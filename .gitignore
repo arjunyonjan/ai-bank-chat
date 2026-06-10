@@ -12,5 +12,18 @@ wheels/
 # Environment variables
 .env
 
-# Trained models (generated)
+# Trained models (generated, ~9GB)
 models/
+
+# Training checkpoints
+checkpoints/
+
+# Regeneratable cache
+data/chunks_cache.pt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
