@@ -1,0 +1,64 @@
+{"query": "who is the ceo of nabil bank", "intent": "ceo_info", "entities": [{"text": "ceo", "type": "position"}, {"text": "nabil bank", "type": "organization"}]}
+{"query": "who runs nabil bank", "intent": "ceo_info", "entities": [{"text": "nabil bank", "type": "organization"}]}
+{"query": "who is the chairman of nabil bank", "intent": "chairman_info", "entities": [{"text": "chairman", "type": "position"}, {"text": "nabil bank", "type": "organization"}]}
+{"query": "who is the board chairman", "intent": "chairman_info", "entities": [{"text": "board chairman", "type": "position"}]}
+{"query": "what is the toll free number", "intent": "contact_info", "entities": [{"text": "toll free number", "type": "contact_type"}]}
+{"query": "how can i contact nabil bank customer care", "intent": "contact_info", "entities": [{"text": "nabil bank", "type": "organization"}, {"text": "customer care", "type": "service"}]}
+{"query": "what is nabil bank helpline number", "intent": "contact_info", "entities": [{"text": "helpline number", "type": "contact_type"}, {"text": "nabil bank", "type": "organization"}]}
+{"query": "when was nabil bank established", "intent": "bank_history", "entities": [{"text": "nabil bank", "type": "organization"}]}
+{"query": "what is the history of nabil bank", "intent": "bank_history", "entities": [{"text": "nabil bank", "type": "organization"}]}
+{"query": "what does nabil stand for", "intent": "bank_history", "entities": [{"text": "nabil", "type": "organization"}]}
+{"query": "what is smartbank", "intent": "mobile_banking", "entities": [{"text": "smartbank", "type": "product"}]}
+{"query": "how do i use the nabil mobile app", "intent": "mobile_banking", "entities": [{"text": "nabil mobile app", "type": "product"}]}
+{"query": "can i pay bills through smartbank", "intent": "mobile_banking", "entities": [{"text": "smartbank", "type": "product"}]}
+{"query": "how many branches does nabil bank have", "intent": "branch_info", "entities": [{"text": "nabil bank", "type": "organization"}]}
+{"query": "where is the nearest nabil bank branch", "intent": "branch_info", "entities": [{"text": "nabil bank", "type": "organization"}]}
+{"query": "how many atms does nabil have", "intent": "atm_info", "entities": [{"text": "atms", "type": "service"}, {"text": "nabil", "type": "organization"}]}
+{"query": "where can i find a nibil atm in kathmandu", "intent": "atm_info", "entities": [{"text": "atm", "type": "service"}, {"text": "kathmandu", "type": "location"}]}
+{"query": "where is nabil bank head office", "intent": "headquarters", "entities": [{"text": "head office", "type": "location"}, {"text": "nabil bank", "type": "organization"}]}
+{"query": "what is the address of nabil bank headquarters", "intent": "headquarters", "entities": [{"text": "headquarters", "type": "location"}, {"text": "nabil bank", "type": "organization"}]}
+{"query": "what is the swift code of nabil bank", "intent": "swift_code", "entities": [{"text": "swift code", "type": "swift_code"}, {"text": "nabil bank", "type": "organization"}]}
+{"query": "what is narbnpka", "intent": "swift_code", "entities": [{"text": "narbnpka", "type": "swift_code"}]}
+{"query": "what is the interest rate for home loan", "intent": "loan_query", "entities": [{"text": "home loan", "type": "loan_type"}, {"text": "interest rate", "type": "product"}]}
+{"query": "how can i apply for a personal loan", "intent": "loan_query", "entities": [{"text": "personal loan", "type": "loan_type"}]}
+{"query": "what are the requirements for vehicle loan", "intent": "loan_query", "entities": [{"text": "vehicle loan", "type": "loan_type"}]}
+{"query": "does nabil offer education loans", "intent": "loan_query", "entities": [{"text": "education loans", "type": "loan_type"}, {"text": "nabil", "type": "organization"}]}
+{"query": "what is the interest rate for savings account", "intent": "account_info", "entities": [{"text": "savings account", "type": "account_type"}, {"text": "interest rate", "type": "product"}]}
+{"query": "what is the minimum balance for savings account", "intent": "account_info", "entities": [{"text": "minimum balance", "type": "requirement"}, {"text": "savings account", "type": "account_type"}]}
+{"query": "how much interest does fixed deposit give", "intent": "account_info", "entities": [{"text": "fixed deposit", "type": "account_type"}, {"text": "interest", "type": "product"}]}
+{"query": "how can i send money from abroad", "intent": "remittance", "entities": [{"text": "money", "type": "amount"}, {"text": "abroad", "type": "location"}]}
+{"query": "what is nremit service", "intent": "remittance", "entities": [{"text": "nremit", "type": "product"}]}
+{"query": "how do i apply for a credit card", "intent": "card_services", "entities": [{"text": "credit card", "type": "card_type"}]}
+{"query": "what types of cards does nabil offer", "intent": "card_services", "entities": [{"text": "nabil", "type": "organization"}, {"text": "cards", "type": "card_type"}]}
+{"query": "i lost my atm card what should i do", "intent": "card_loss", "entities": [{"text": "atm card", "type": "card_type"}]}
+{"query": "how do i block my lost debit card", "intent": "card_loss", "entities": [{"text": "debit card", "type": "card_type"}]}
+{"query": "how can i open a bank account", "intent": "account_opening", "entities": [{"text": "bank account", "type": "account_type"}]}
+{"query": "what documents are needed to open an account", "intent": "account_opening", "entities": [{"text": "documents", "type": "requirement"}, {"text": "account", "type": "account_type"}]}
+{"query": "what is the minimum deposit to open savings account", "intent": "account_opening", "entities": [{"text": "minimum deposit", "type": "requirement"}, {"text": "savings account", "type": "account_type"}]}
+{"query": "how do i file a complaint", "intent": "complaint", "entities": []}
+{"query": "i want to report a problem with my account", "intent": "complaint", "entities": [{"text": "account", "type": "account_type"}]}
+{"query": "what services do you offer for nris", "intent": "nri_services", "entities": [{"text": "nris", "type": "person"}]}
+{"query": "can non resident nepalis open an account", "intent": "nri_services", "entities": [{"text": "non resident nepalis", "type": "person"}, {"text": "account", "type": "account_type"}]}
+{"query": "what are the requirements for opening an nri account", "intent": "nri_services", "entities": [{"text": "nri account", "type": "account_type"}]}
+{"query": "how to open nri savings account from abroad", "intent": "nri_services", "entities": [{"text": "nri savings account", "type": "account_type"}, {"text": "abroad", "type": "location"}]}
+{"query": "what documents are needed for nri account opening", "intent": "nri_services", "entities": [{"text": "nri account", "type": "account_type"}, {"text": "documents", "type": "requirement"}]}
+{"query": "what are the benefits of nri account", "intent": "nri_services", "entities": [{"text": "nri account", "type": "account_type"}]}
+{"query": "can i open nri account online", "intent": "nri_services", "entities": [{"text": "nri account", "type": "account_type"}]}
+{"query": "nri repatriation rules for nepal", "intent": "nri_services", "entities": [{"text": "repatriation", "type": "service"}, {"text": "nepal", "type": "location"}]}
+{"query": "tell me about nri fixed deposit interest rates", "intent": "nri_services", "entities": [{"text": "nri fixed deposit", "type": "account_type"}, {"text": "interest rates", "type": "product"}]}
+{"query": "can nri open joint account with resident nepali", "intent": "nri_services", "entities": [{"text": "nri", "type": "person"}, {"text": "joint account", "type": "account_type"}, {"text": "resident nepali", "type": "person"}]}
+{"query": "nri account for non resident nepali documents needed", "intent": "nri_services", "entities": [{"text": "nri account", "type": "account_type"}, {"text": "non resident nepali", "type": "person"}, {"text": "documents", "type": "requirement"}]}
+{"query": "what is the email address of nabil bank", "intent": "contact_info", "entities": [{"text": "email address", "type": "contact_type"}, {"text": "nabil bank", "type": "organization"}]}
+{"query": "what is the phone number for nabil bank", "intent": "contact_info", "entities": [{"text": "phone number", "type": "contact_type"}, {"text": "nabil bank", "type": "organization"}]}
+{"query": "how do i transfer money through smartbank", "intent": "mobile_banking", "entities": [{"text": "smartbank", "type": "product"}, {"text": "money", "type": "amount"}]}
+{"query": "can i do mobile recharge through nabil app", "intent": "mobile_banking", "entities": [{"text": "mobile recharge", "type": "service"}, {"text": "nabil app", "type": "product"}]}
+{"query": "what interest rate for gold loan", "intent": "loan_query", "entities": [{"text": "gold loan", "type": "loan_type"}, {"text": "interest rate", "type": "product"}]}
+{"query": "tell me about business loan options", "intent": "loan_query", "entities": [{"text": "business loan", "type": "loan_type"}]}
+{"query": "does nabil have prepaid cards", "intent": "card_services", "entities": [{"text": "prepaid cards", "type": "card_type"}, {"text": "nabil", "type": "organization"}]}
+{"query": "what rewards do nabil credit cards offer", "intent": "card_services", "entities": [{"text": "credit cards", "type": "card_type"}, {"text": "rewards", "type": "product"}]}
+{"query": "how do i check my account balance", "intent": "account_info", "entities": [{"text": "account balance", "type": "service"}]}
+{"query": "what is nabil bank stock symbol", "intent": "general", "entities": [{"text": "nabil bank", "type": "organization"}, {"text": "stock symbol", "type": "product"}]}
+{"query": "is nabil bank listed on nepal stock exchange", "intent": "general", "entities": [{"text": "nabil bank", "type": "organization"}, {"text": "nepal stock exchange", "type": "organization"}]}
+{"query": "what is foreign exchange rate at nabil", "intent": "general", "entities": [{"text": "foreign exchange rate", "type": "product"}, {"text": "nabil", "type": "organization"}]}
+{"query": "send five thousand rupees to ramesh sharma", "intent": "remittance", "entities": [{"text": "five thousand", "type": "amount"}, {"text": "rupees", "type": "currency"}, {"text": "ramesh sharma", "type": "person"}]}
+{"query": "what is the procedure for lost card", "intent": "card_loss", "entities": [{"text": "card", "type": "card_type"}]}

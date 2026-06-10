@@ -1,0 +1,38 @@
+{
+  "ceo": {
+    "keywords": ["ceo", "chief executive", "who runs nabil", "nabil bank ceo", "executive"],
+    "answer": "The CEO of Nabil Bank is Mr. Gyanendra Prasad Dhungana."
+  },
+  "chairman": {
+    "keywords": ["chairman", "chairperson", "who heads nabil", "board chairman"],
+    "answer": "The Chairman of Nabil Bank is Mr. Upendra Poudyal."
+  },
+  "tollfree": {
+    "keywords": ["toll free", "helpline", "customer care", "contact number", "call", "phone"],
+    "answer": "Nabil Bank's toll-free number is 16600123456. Hotlines: 01-5970000, 01-5970100"
+  },
+  "nabil": {
+    "keywords": ["nabil", "nabill", "nabil bank", "what is nabil", "bank history"],
+    "answer": "Nabil Bank was established on July 12, 1984 as Nepal's first joint-venture bank."
+  },
+  "smartbank": {
+    "keywords": ["smartbank", "smart bank", "nabil app", "mobile app", "nbank"],
+    "answer": "SmartBank is Nabil Bank's mobile app for fund transfers, bill payments, and QR code scanning."
+  },
+  "branch": {
+    "keywords": ["branch", "branches", "how many branches", "branch location"],
+    "answer": "Nabil Bank has 268+ branches across Nepal."
+  },
+  "atm": {
+    "keywords": ["atm", "atms", "cash machine", "withdrawal"],
+    "answer": "Nabil Bank has 321+ ATMs nationwide."
+  },
+  "headquarters": {
+    "keywords": ["headquarters", "head office", "hq", "main office"],
+    "answer": "Nabil Bank's headquarters is at Nabil Center, Durbarmarg, Kathmandu."
+  },
+  "swift": {
+    "keywords": ["swift", "swift code", "bic"],
+    "answer": "Nabil Bank's SWIFT code is NARBNPKA."
+  }
+}
