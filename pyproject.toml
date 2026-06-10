@@ -14,6 +14,7 @@ dependencies = [
     "gliclass>=0.1.18",
     "gliner>=0.2.26",
     "huggingface-hub>=1.18.0",
+    "lancedb>=0.33.0",
     "requests>=2.34.2",
     "sentence-transformers>=5.5.1",
     "transformers>=5.1.0",

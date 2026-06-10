@@ -20,6 +20,7 @@ checkpoints/
 
 # Regeneratable cache
 data/chunks_cache.pt
+data/lancedb/
 
 # Jupyter
 .ipynb_checkpoints/
